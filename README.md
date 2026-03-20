@@ -18,5 +18,4 @@ This project is designed to solve real-world problems using modern technologies.
 2. Install required libraries
 3. Run the main file
 
-## Author
-Your Name
+
